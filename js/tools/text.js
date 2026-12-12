@@ -1,0 +1,2 @@
+export const countText = text => ({words:(text.trim().match(/\S+/g)||[]).length,characters:text.length,noSpaces:text.replace(/\s/g,'').length,lines:text?text.split(/\r\n|\r|\n/).length:0});
+export const convertCase = (text,mode) => ({upper:()=>text.toUpperCase(),lower:()=>text.toLowerCase(),title:()=>text.toLowerCase().replace(/(^|\s|[-'])\S/g,s=>s.toUpperCase()),sentence:()=>text.toLowerCase().replace(/(^\s*|[.!?]\s+)[a-z]/g,s=>s.toUpperCase())}[mode]||(()=>text))();

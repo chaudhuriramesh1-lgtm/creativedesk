@@ -1,0 +1,13 @@
+{
+  "name": "CreativeDesk — Your Creative Workspace",
+  "short_name": "CreativeDesk",
+  "description": "Free, private, browser-based creative and productivity tools.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#101827",
+  "icons": [
+    {"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
