@@ -1,4 +1,4 @@
-const CACHE_NAME='creativedesk-shell-v1';
+const CACHE_NAME='creativedesk-shell-v2';
 const APP_SHELL=['./','./index.html','./css/styles.css','./js/app.js','./js/catalog.js','./js/tools/image.js','./js/tools/text.js','./js/tools/print.js','./manifest.webmanifest','./assets/icon.svg'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(APP_SHELL)));self.skipWaiting();});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE_NAME).map(key=>caches.delete(key)))));self.clients.claim();});
