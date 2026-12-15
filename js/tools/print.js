@@ -1,0 +1,1 @@
+export function calculatePrintSize(width,height,dpi){const d=Number(dpi);if(!width||!height||!d)throw new Error('Enter valid pixel dimensions and DPI.');return {widthIn:(Number(width)/d).toFixed(2),heightIn:(Number(height)/d).toFixed(2),widthCm:(Number(width)/d*2.54).toFixed(2),heightCm:(Number(height)/d*2.54).toFixed(2)};}
